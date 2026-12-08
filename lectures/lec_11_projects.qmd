@@ -11,30 +11,17 @@ format:
 
 # [EP 11: The Build]{.flow} {.title}
 
-## The shop has a new owner
-
-MunchCorp runs the shop now. Tobi kept his job, the investor kept her spreadsheets, and her next due-diligence visit already has a date: **Session XII**, when your projects run in this room.
-
-. . .
-
-Until then, the shop rule stands: pull before you start, push when you stop, and let the commit history do the talking.
-
-. . .
-
-Before you build: how to make your agent stop repeating the same mistakes, and the mark that AI text now carries.
-
-# [Teach Your Agent]{.flow} {.title}
-
-## The friction you know
+## The friction working with AI agents
 
 - One week in, you have corrected your agent on the same things again and again: naming style, the library you prefer, "keep functions short", "round money to two decimals"
 - Every session starts from zero: the agent remembers [nothing]{.highlight} between sessions (Session X, the loop)
 - Explaining the same thing five times is work you should not be doing
+- It is work you also [don't have to do]{.highlight}
 
 ## Package the rules once
 
 - Put your project rules in **one markdown file** in the repo: `AGENTS.md`
-- What goes in: what the project is, the tools it uses, naming and style conventions, "any AI use lands in the README disclosure"
+- What goes in: what the project is, the tools it uses, naming and style conventions,  for example "any AI use lands in the README disclosure"
 - Mistral Vibe reads it at every session start, automatically: write the rules once, stop repeating them
 
 ## Skills: instructions on demand
@@ -64,17 +51,12 @@ Plain markdown you own, at `.vibe/skills/verify/SKILL.md`, versioned with the pr
 
 ## Write your own
 
-- Any workflow you have explained to the agent [twice]{.highlight} deserves a skill
-- Keep it short: a page of instructions, not an essay
-- Prune it when the workflow changes: a stale skill misleads
-- Downloading one? Vet it by [reading it]{.highlight}, not by how popular it is
+- Any workflow you have explained to the agent [several times]{.highlight} deserves a skill
+- Keep it short if possible: a page of instructions
+- Prune it when the workflow changes: a stale skill misleads agents
+- Downloading one? Judge it by [reading it]{.highlight}, not by how popular it is
 
-## What not to hand over
-
-- The parts you must be able to **defend at the demo**: design choices, the statistics, why this approach
-- A file can carry conventions. It cannot carry your judgment, and the demo questions come to you, not to it
-
-# [The Mark]{.flow} {.title}
+# [Watermarking]{.flow} {.title}
 
 ## Could anyone tell?
 
@@ -124,8 +106,7 @@ Presence without disclosure, though, looks exactly like what it is.
 - The README says what it does, how to run it, and carries the **AI disclosure section**
 - The commit history tells the story: small steps, messages that mean something
 - `git status` is clean: all committed, nothing important ignored
-- I am invited, and the link is on Moodle before your demo
-
+- I am invited to the repo before the demo
 . . .
 
 :::{.callout-tip}
@@ -145,26 +126,7 @@ Run the fresh-clone test **today**, not on demo morning. It always finds somethi
 
 ## Today
 
-- **Pull before you start, push when you stop.** GitHub is your backup; commit as you go
+- **Pull before you start, push when you stop.** GitHub is your backup, commit as you go
 - Progress today means one working step pushed to GitHub, with commits that tell the story
 - I am in the room: use me for blockers, design questions, and "is this scope realistic?"
 - Use the agent where it helps, and note down what it did for your disclosure section
-
-## When you're stuck
-
-:::{.callout-tip}
-A red traceback you have never seen? Read the last line first, exactly as in Part I. Then, and only then, the agent.
-:::
-
-# [Wrap-up]{.flow} {.title}
-
-## Four things to remember
-
-- Rules in `AGENTS.md` for the [always]{.highlight} stuff, skills for the on-demand stuff, both plain markdown you own
-- AI text carries a [watermark]{.highlight} now: fluent, normal-looking, detectable by the provider
-- The fresh-clone test is the cheapest bug you will ever catch
-- A demo is the thing running, the disclosure, and one thing that broke
-
-. . .
-
-Next session: **Demo Day**. The investor is in the audience.
